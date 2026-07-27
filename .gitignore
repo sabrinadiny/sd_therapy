@@ -3,4 +3,14 @@
 .pixi
 *.egg-info
 jobs
-*.wav
+*.wav__pycache__/
+*.py[cod]
+.pixi/
+.cache/
+data/
+data_synced/
+meg_data/
+preproc/
+logs/
+outputs/
+results/
